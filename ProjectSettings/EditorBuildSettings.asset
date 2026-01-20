@@ -4,5 +4,25 @@
 EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
-  m_Scenes: []
-  m_configObjects: {}
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Lobby.unity
+    guid: 9fc0d4010bbf28b4594072e72b8655ab
+  - enabled: 1
+    path: Assets/Scenes/Bekantan.unity
+    guid: 32f13ff9ce1522f46ac0125415a9c434
+  - enabled: 1
+    path: Assets/Scenes/Elangjawa.unity
+    guid: ce104b9eadd81bf4fbcc3459b83a4f62
+  - enabled: 1
+    path: Assets/Scenes/Kasuari.unity
+    guid: f0dd789b89166414c871b1fa094e938f
+  - enabled: 1
+    path: Assets/Scenes/Komodo.unity
+    guid: 1dee2936616798c47857798b9740fe3c
+  - enabled: 1
+    path: Assets/Scenes/Yaki.unity
+    guid: 21b7a3fec7eba7f43abdfd0cddb391f8
+  m_configObjects:
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: e57111b48ae1592468a88988b79a812d, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: cf2cad57c8b819e429add5d7b2ffdfd1, type: 2}

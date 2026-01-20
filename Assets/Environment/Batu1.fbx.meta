@@ -3,7 +3,27 @@ guid: 0776e0a5a486ef849ad9ede1359f9e91
 ModelImporter:
   serializedVersion: 21300
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: bartu _MT_rock__BaseColor
+    second: {fileID: 2800000, guid: a263ed4630141c947916839438abbeab, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: bartu _MT_rock__Metallic
+    second: {fileID: 2800000, guid: 01fcb7a81fb921749b2bcfed119aac57, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: bartu _MT_rock__Normal
+    second: {fileID: 2800000, guid: 128067013b7ec874985c44500a8d8452, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: bartu _MT_rock__Roughness
+    second: {fileID: 2800000, guid: e769cc5dbcc46e44cb01638bcc782219, type: 3}
   materials:
     materialImportMode: 2
     materialName: 0
